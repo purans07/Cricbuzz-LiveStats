@@ -5,13 +5,28 @@
     "provider_version": "v2",
     "capability": "live_matches",
     "resource_key": "list",
-    "fetched_at": "2026-12-03T05:07:33Z",
-    "upstream_updated_at": "2026-12-03T05:07:23Z",
+    "fetched_at": "2026-12-04T05:59:59Z",
+    "upstream_updated_at": "2026-12-04T05:57:00Z",
     "completeness": "partial"
   },
   "tables": [
     {
       "rows": [
+        {
+          "code": "INTERNATIONAL_T20",
+          "family": "T20",
+          "level": "international"
+        },
+        {
+          "code": "ODI",
+          "family": "ODI",
+          "level": "international"
+        },
+        {
+          "code": "LEAGUE_T20",
+          "family": "T20",
+          "level": "domestic"
+        },
         {
           "code": "DOMESTIC_TEST",
           "family": "TEST",
@@ -22,6 +37,86 @@
     },
     {
       "rows": [
+        {
+          "external_id": "4083",
+          "is_international": 1,
+          "name": "Nepal A"
+        },
+        {
+          "external_id": "555",
+          "is_international": 1,
+          "name": "Bhutan"
+        },
+        {
+          "external_id": "161",
+          "is_international": 1,
+          "name": "Namibia"
+        },
+        {
+          "external_id": "44",
+          "is_international": 1,
+          "name": "Uganda"
+        },
+        {
+          "external_id": "72",
+          "is_international": 1,
+          "name": "Nepal"
+        },
+        {
+          "external_id": "527",
+          "is_international": 1,
+          "name": "Italy"
+        },
+        {
+          "external_id": "245",
+          "is_international": 0,
+          "name": "Punjab"
+        },
+        {
+          "external_id": "241",
+          "is_international": 0,
+          "name": "Andhra"
+        },
+        {
+          "external_id": "248",
+          "is_international": 0,
+          "name": "Vidarbha"
+        },
+        {
+          "external_id": "170",
+          "is_international": 0,
+          "name": "Baroda"
+        },
+        {
+          "external_id": "89",
+          "is_international": 0,
+          "name": "Titans"
+        },
+        {
+          "external_id": "157",
+          "is_international": 0,
+          "name": "Lions"
+        },
+        {
+          "external_id": "1759",
+          "is_international": 0,
+          "name": "Boland"
+        },
+        {
+          "external_id": "90",
+          "is_international": 0,
+          "name": "Dolphins"
+        },
+        {
+          "external_id": "281",
+          "is_international": 0,
+          "name": "Knights"
+        },
+        {
+          "external_id": "155",
+          "is_international": 0,
+          "name": "Warriors"
+        },
         {
           "external_id": "158",
           "is_international": 0,
@@ -58,6 +153,46 @@
     {
       "rows": [
         {
+          "city": "Gelephu",
+          "external_id": "1437889",
+          "name": "Gelephu International Cricket Ground"
+        },
+        {
+          "city": "Kathmandu",
+          "external_id": "1489",
+          "name": "Mulpani Cricket Ground"
+        },
+        {
+          "city": "Kirtipur",
+          "external_id": "458",
+          "name": "Tribhuvan University International Cricket Ground"
+        },
+        {
+          "city": "Nagpur",
+          "external_id": "29",
+          "name": "Vidarbha Cricket Association Ground, Civil Lines"
+        },
+        {
+          "city": "Nagpur",
+          "external_id": "228",
+          "name": "Vidarbha Cricket Association Stadium, Jamtha"
+        },
+        {
+          "city": "Centurion",
+          "external_id": "75",
+          "name": "SuperSport Park"
+        },
+        {
+          "city": "Durban",
+          "external_id": "74",
+          "name": "Kingsmead"
+        },
+        {
+          "city": "Bloemfontein",
+          "external_id": "72",
+          "name": "Mangaung Oval"
+        },
+        {
           "city": "Adelaide",
           "external_id": "40",
           "name": "Adelaide Oval"
@@ -78,6 +213,30 @@
     {
       "rows": [
         {
+          "end_date": "2026-12-15",
+          "external_id": "13769",
+          "name": "Gelephu Men's T20I Series, 2026",
+          "start_date": "2026-12-04"
+        },
+        {
+          "end_date": "2026-12-23",
+          "external_id": "13453",
+          "name": "ICC Cricket World Cup Qualifier Play-off 2026",
+          "start_date": "2026-12-04"
+        },
+        {
+          "end_date": "2026-12-08",
+          "external_id": "12420",
+          "name": "Syed Mushtaq Ali Trophy Elite 2026",
+          "start_date": "2026-11-14"
+        },
+        {
+          "end_date": "2027-05-02",
+          "external_id": "13140",
+          "name": "CSA Four-Day Series Division One 2026-27",
+          "start_date": "2026-09-10"
+        },
+        {
           "end_date": "2027-03-31",
           "external_id": "12717",
           "name": "Sheffield Shield 2026-27",
@@ -88,6 +247,46 @@
     },
     {
       "rows": [
+        {
+          "format_id": {
+            "code": "INTERNATIONAL_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13769",
+            "table": "series"
+          }
+        },
+        {
+          "format_id": {
+            "code": "ODI",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13453",
+            "table": "series"
+          }
+        },
+        {
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12420",
+            "table": "series"
+          }
+        },
+        {
+          "format_id": {
+            "code": "DOMESTIC_TEST",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13140",
+            "table": "series"
+          }
+        },
         {
           "format_id": {
             "code": "DOMESTIC_TEST",
@@ -104,6 +303,158 @@
     {
       "rows": [
         {
+          "description": "1st Match",
+          "external_id": "185693",
+          "format_id": {
+            "code": "INTERNATIONAL_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13769",
+            "table": "series"
+          },
+          "starts_at": "2026-12-04T04:00:00Z",
+          "status": "live",
+          "status_text": "Bhutan opt to bowl",
+          "venue_id": {
+            "external_id": "1437889",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "2nd Match",
+          "external_id": "178227",
+          "format_id": {
+            "code": "ODI",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13453",
+            "table": "series"
+          },
+          "starts_at": "2026-12-04T03:15:00Z",
+          "status": "live",
+          "status_text": "Uganda opt to bowl",
+          "venue_id": {
+            "external_id": "1489",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "1st Match",
+          "external_id": "178220",
+          "format_id": {
+            "code": "ODI",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13453",
+            "table": "series"
+          },
+          "starts_at": "2026-12-04T03:15:00Z",
+          "status": "live",
+          "status_text": "Italy opt to bowl",
+          "venue_id": {
+            "external_id": "458",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "9th Match, Super League, Group B",
+          "external_id": "165401",
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12420",
+            "table": "series"
+          },
+          "starts_at": "2026-12-04T05:30:00Z",
+          "status": "live",
+          "status_text": "Andhra opt to bowl",
+          "venue_id": {
+            "external_id": "29",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "10th Match, Super League, Group A",
+          "external_id": "165411",
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12420",
+            "table": "series"
+          },
+          "starts_at": "2026-12-04T05:30:00Z",
+          "status": "live",
+          "status_text": "Baroda opt to bowl",
+          "venue_id": {
+            "external_id": "228",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "19th Match",
+          "external_id": "171851",
+          "format_id": {
+            "code": "DOMESTIC_TEST",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13140",
+            "table": "series"
+          },
+          "starts_at": "2026-12-03T08:00:00Z",
+          "status": "live",
+          "status_text": "Day 1: Stumps",
+          "venue_id": {
+            "external_id": "75",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "17th Match",
+          "external_id": "171840",
+          "format_id": {
+            "code": "DOMESTIC_TEST",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13140",
+            "table": "series"
+          },
+          "starts_at": "2026-12-03T08:00:00Z",
+          "status": "live",
+          "status_text": "Day 1: Stumps",
+          "venue_id": {
+            "external_id": "74",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "18th Match",
+          "external_id": "171850",
+          "format_id": {
+            "code": "DOMESTIC_TEST",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13140",
+            "table": "series"
+          },
+          "starts_at": "2026-12-03T08:00:00Z",
+          "status": "live",
+          "status_text": "Day 1: Stumps",
+          "venue_id": {
+            "external_id": "72",
+            "table": "venues"
+          }
+        },
+        {
           "description": "18th Match",
           "external_id": "166720",
           "format_id": {
@@ -116,7 +467,7 @@
           },
           "starts_at": "2026-12-03T00:00:00Z",
           "status": "live",
-          "status_text": "South Australia opt to bat",
+          "status_text": "Day 2: 3rd Session - Tasmania trail by 126 runs",
           "venue_id": {
             "external_id": "40",
             "table": "venues"
@@ -134,8 +485,8 @@
             "table": "series"
           },
           "starts_at": "2026-12-02T23:30:00Z",
-          "status": "live",
-          "status_text": "Day 1: 2nd Session",
+          "status": "unknown",
+          "status_text": "Day 2: Rain stops play - Western Australia trail by 235 runs",
           "venue_id": {
             "external_id": "34",
             "table": "venues"
@@ -154,7 +505,7 @@
           },
           "starts_at": "2026-12-02T23:30:00Z",
           "status": "live",
-          "status_text": "Day 1: Lunch Break",
+          "status_text": "Day 2: 3rd Session - Queensland trail by 316 runs",
           "venue_id": {
             "external_id": "87",
             "table": "venues"
@@ -165,6 +516,182 @@
     },
     {
       "rows": [
+        {
+          "match_id": {
+            "external_id": "185693",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "4083",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "185693",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "555",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "178227",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "161",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "178227",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "44",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "178220",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "72",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "178220",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "527",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "165401",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "245",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "165401",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "241",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "165411",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "248",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "165411",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "170",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "171851",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "89",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "171851",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "157",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "171840",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "1759",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "171840",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "90",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "171850",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "281",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "171850",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "155",
+            "table": "teams"
+          }
+        },
         {
           "match_id": {
             "external_id": "166720",
@@ -238,6 +765,186 @@
       "rows": [
         {
           "batting_team_id": {
+            "external_id": "4083",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "555",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 114,
+          "match_id": {
+            "external_id": "185693",
+            "table": "matches"
+          },
+          "total_runs": 164,
+          "wickets": 3
+        },
+        {
+          "batting_team_id": {
+            "external_id": "161",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "44",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 210,
+          "match_id": {
+            "external_id": "178227",
+            "table": "matches"
+          },
+          "total_runs": 147,
+          "wickets": 3
+        },
+        {
+          "batting_team_id": {
+            "external_id": "72",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "527",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 204,
+          "match_id": {
+            "external_id": "178220",
+            "table": "matches"
+          },
+          "total_runs": 108,
+          "wickets": 4
+        },
+        {
+          "batting_team_id": {
+            "external_id": "245",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "241",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 33,
+          "match_id": {
+            "external_id": "165401",
+            "table": "matches"
+          },
+          "total_runs": 65,
+          "wickets": 1
+        },
+        {
+          "batting_team_id": {
+            "external_id": "248",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "170",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 30,
+          "match_id": {
+            "external_id": "165411",
+            "table": "matches"
+          },
+          "total_runs": 37,
+          "wickets": 2
+        },
+        {
+          "batting_team_id": {
+            "external_id": "89",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "157",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 444,
+          "match_id": {
+            "external_id": "171851",
+            "table": "matches"
+          },
+          "total_runs": 262,
+          "wickets": 6
+        },
+        {
+          "batting_team_id": {
+            "external_id": "1759",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "90",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 388,
+          "match_id": {
+            "external_id": "171840",
+            "table": "matches"
+          },
+          "total_runs": 220,
+          "wickets": 1
+        },
+        {
+          "batting_team_id": {
+            "external_id": "281",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "155",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 518,
+          "match_id": {
+            "external_id": "171850",
+            "table": "matches"
+          },
+          "total_runs": 268,
+          "wickets": 8
+        },
+        {
+          "batting_team_id": {
+            "external_id": "158",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "166",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 582,
+          "match_id": {
+            "external_id": "166720",
+            "table": "matches"
+          },
+          "total_runs": 277,
+          "wickets": 10
+        },
+        {
+          "batting_team_id": {
+            "external_id": "166",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "158",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 366,
+          "match_id": {
+            "external_id": "166720",
+            "table": "matches"
+          },
+          "total_runs": 151,
+          "wickets": 4
+        },
+        {
+          "batting_team_id": {
             "external_id": "104",
             "table": "teams"
           },
@@ -246,13 +953,31 @@
             "table": "teams"
           },
           "innings_number": 1,
-          "legal_balls": 187,
+          "legal_balls": 580,
           "match_id": {
             "external_id": "166703",
             "table": "matches"
           },
-          "total_runs": 121,
-          "wickets": 2
+          "total_runs": 405,
+          "wickets": 10
+        },
+        {
+          "batting_team_id": {
+            "external_id": "87",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "104",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 330,
+          "match_id": {
+            "external_id": "166703",
+            "table": "matches"
+          },
+          "total_runs": 170,
+          "wickets": 1
         },
         {
           "batting_team_id": {
@@ -264,12 +989,31 @@
             "table": "teams"
           },
           "innings_number": 1,
-          "legal_balls": 192,
+          "legal_balls": 802,
           "match_id": {
             "external_id": "166713",
             "table": "matches"
           },
-          "total_runs": 63
+          "total_runs": 379,
+          "wickets": 10
+        },
+        {
+          "batting_team_id": {
+            "external_id": "164",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "52",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 204,
+          "match_id": {
+            "external_id": "166713",
+            "table": "matches"
+          },
+          "total_runs": 63,
+          "wickets": 4
         }
       ],
       "table": "innings"
