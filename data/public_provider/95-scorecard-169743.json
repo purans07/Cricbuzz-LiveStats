@@ -1,0 +1,804 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "provider": "cricketapilive-cricbuzz-cricket",
+    "provider_version": "v2",
+    "capability": "match_scorecard",
+    "resource_key": "169743",
+    "fetched_at": "2026-12-09T19:01:06Z",
+    "upstream_updated_at": "2026-12-09T19:01:06Z",
+    "completeness": "partial"
+  },
+  "tables": [
+    {
+      "rows": [
+        {
+          "external_id": "11374",
+          "full_name": "Laura Wolvaardt"
+        },
+        {
+          "external_id": "1485210",
+          "full_name": "Alexandra Clare Candler"
+        },
+        {
+          "external_id": "14818",
+          "full_name": "Nondumiso Shangase"
+        },
+        {
+          "external_id": "9198",
+          "full_name": "Sune Luus"
+        },
+        {
+          "external_id": "9182",
+          "full_name": "Marizanne Kapp"
+        },
+        {
+          "external_id": "39247",
+          "full_name": "Annerie Dercksen"
+        },
+        {
+          "external_id": "36704",
+          "full_name": "Karabo Meso"
+        },
+        {
+          "external_id": "52467",
+          "full_name": "Eliz-mari Marx"
+        },
+        {
+          "external_id": "1409107",
+          "full_name": "Caitlin Wyngaard"
+        },
+        {
+          "external_id": "36671",
+          "full_name": "Oluhle Siyo"
+        },
+        {
+          "external_id": "15470",
+          "full_name": "Nonkululeko Mlaba"
+        },
+        {
+          "external_id": "40826",
+          "full_name": "Sayali Satghare"
+        },
+        {
+          "external_id": "1448841",
+          "full_name": "Kranti Gaud"
+        },
+        {
+          "external_id": "11326",
+          "full_name": "Sneh Rana"
+        },
+        {
+          "external_id": "40640",
+          "full_name": "Jintimani Kalita"
+        },
+        {
+          "external_id": "11098",
+          "full_name": "Deepti Sharma"
+        },
+        {
+          "external_id": "14825",
+          "full_name": "Shafali Verma"
+        }
+      ],
+      "table": "players"
+    },
+    {
+      "rows": [
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "11374",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1485210",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "14818",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "9198",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "9182",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "39247",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "36704",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "52467",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1409107",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "36671",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "15470",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "40826",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1448841",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "11326",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "40640",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "11098",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "14825",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "match_players"
+    },
+    {
+      "rows": [
+        {
+          "batting_team_id": {
+            "external_id": "260",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 593,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "total_runs": 276,
+          "wickets": 10
+        }
+      ],
+      "table": "innings"
+    },
+    {
+      "rows": [
+        {
+          "balls_faced": 32,
+          "batting_position": 1,
+          "dismissal_text": "c Deepti Sharma b Sneh Rana",
+          "fours": 5,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "11374",
+            "table": "players"
+          },
+          "runs": 23,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 102,
+          "batting_position": 2,
+          "dismissal_text": "lbw b Sayali Satghare",
+          "fours": 7,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1485210",
+            "table": "players"
+          },
+          "runs": 41,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 2,
+          "batting_position": 3,
+          "dismissal_text": "c Shafali Verma b Sneh Rana",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "14818",
+            "table": "players"
+          },
+          "runs": 0,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 120,
+          "batting_position": 4,
+          "dismissal_text": "c Shafali Verma b Deepti Sharma",
+          "fours": 6,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "9198",
+            "table": "players"
+          },
+          "runs": 51,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 133,
+          "batting_position": 5,
+          "dismissal_text": "c Kranti Gaud b Sayali Satghare",
+          "fours": 7,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "9182",
+            "table": "players"
+          },
+          "runs": 60,
+          "sixes": 1,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 90,
+          "batting_position": 6,
+          "dismissal_text": "lbw b Jintimani Kalita",
+          "fours": 2,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "39247",
+            "table": "players"
+          },
+          "runs": 29,
+          "sixes": 1,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 24,
+          "batting_position": 7,
+          "dismissal_text": "b Sayali Satghare",
+          "fours": 2,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "36704",
+            "table": "players"
+          },
+          "runs": 10,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 12,
+          "batting_position": 8,
+          "dismissal_text": "c and b Sayali Satghare",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "52467",
+            "table": "players"
+          },
+          "runs": 1,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 16,
+          "batting_position": 9,
+          "dismissal_text": "b Sneh Rana",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1409107",
+            "table": "players"
+          },
+          "runs": 13,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 31,
+          "batting_position": 10,
+          "dismissal_text": "batting",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 0,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "36671",
+            "table": "players"
+          },
+          "runs": 14,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 32,
+          "batting_position": 11,
+          "dismissal_text": "c Richa Ghosh b Deepti Sharma",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "15470",
+            "table": "players"
+          },
+          "runs": 19,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "260",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "batting_performances"
+    },
+    {
+      "rows": [
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "legal_balls": 108,
+          "maidens": 4,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "40826",
+            "table": "players"
+          },
+          "runs_conceded": 52,
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "wickets": 4
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "legal_balls": 114,
+          "maidens": 3,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1448841",
+            "table": "players"
+          },
+          "runs_conceded": 53,
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "wickets": 0
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "legal_balls": 174,
+          "maidens": 6,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "11326",
+            "table": "players"
+          },
+          "runs_conceded": 75,
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "wickets": 3
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "legal_balls": 84,
+          "maidens": 3,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "40640",
+            "table": "players"
+          },
+          "runs_conceded": 36,
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "wickets": 1
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "legal_balls": 107,
+          "maidens": 5,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "11098",
+            "table": "players"
+          },
+          "runs_conceded": 46,
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "wickets": 2
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "169743",
+            "table": "innings"
+          },
+          "legal_balls": 6,
+          "maidens": 1,
+          "match_id": {
+            "external_id": "169743",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "14825",
+            "table": "players"
+          },
+          "runs_conceded": 0,
+          "team_id": {
+            "external_id": "97",
+            "table": "teams"
+          },
+          "wickets": 0
+        }
+      ],
+      "table": "bowling_performances"
+    }
+  ]
+}
