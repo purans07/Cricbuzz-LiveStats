@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "provider": "cricketapilive-cricbuzz-cricket",
+    "provider_version": "v2",
+    "capability": "live_matches",
+    "resource_key": "list",
+    "fetched_at": "2026-12-14T22:46:50Z",
+    "upstream_updated_at": "2026-12-14T21:51:30Z",
+    "completeness": "partial"
+  },
+  "tables": [
+    {
+      "rows": [
+        {
+          "code": "LEAGUE_T20",
+          "family": "T20",
+          "level": "domestic"
+        },
+        {
+          "code": "DOMESTIC_T20",
+          "family": "T20",
+          "level": "domestic"
+        }
+      ],
+      "table": "formats"
+    },
+    {
+      "rows": [
+        {
+          "external_id": "1298",
+          "is_international": 0,
+          "name": "Dubai Capitals"
+        },
+        {
+          "external_id": "1300",
+          "is_international": 0,
+          "name": "Abu Dhabi Knight Riders"
+        },
+        {
+          "external_id": "3833",
+          "is_international": 0,
+          "name": "Chhattisgarh Cheetahs"
+        },
+        {
+          "external_id": "3857",
+          "is_international": 0,
+          "name": "Kerala Kathakali Kings XI"
+        }
+      ],
+      "table": "teams"
+    },
+    {
+      "rows": [
+        {
+          "city": "Abu Dhabi",
+          "external_id": "94",
+          "name": "Zayed Cricket Stadium"
+        },
+        {
+          "city": "Bengaluru",
+          "external_id": "1438513",
+          "name": "Acharya Stadium"
+        }
+      ],
+      "table": "venues"
+    },
+    {
+      "rows": [
+        {
+          "end_date": "2026-12-22",
+          "external_id": "12037",
+          "name": "International League T20 2026",
+          "start_date": "2026-11-21"
+        },
+        {
+          "end_date": "2027-01-01",
+          "external_id": "13593",
+          "name": "Indian Softball Cricket League 2026",
+          "start_date": "2026-11-25"
+        }
+      ],
+      "table": "series"
+    },
+    {
+      "rows": [
+        {
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12037",
+            "table": "series"
+          }
+        },
+        {
+          "format_id": {
+            "code": "DOMESTIC_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13593",
+            "table": "series"
+          }
+        }
+      ],
+      "table": "series_formats"
+    },
+    {
+      "rows": [
+        {
+          "description": "30th Match",
+          "external_id": "175450",
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12037",
+            "table": "series"
+          },
+          "starts_at": "2026-12-14T14:30:00Z",
+          "status": "completed",
+          "status_text": "Abu Dhabi Knight Riders won by 4 wkts",
+          "venue_id": {
+            "external_id": "94",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "77th Match, Group A",
+          "external_id": "179053",
+          "format_id": {
+            "code": "DOMESTIC_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13593",
+            "table": "series"
+          },
+          "starts_at": "2026-12-14T15:30:00Z",
+          "status": "completed",
+          "status_text": "Kerala Kathakali Kings XI won by 5 wkts",
+          "venue_id": {
+            "external_id": "1438513",
+            "table": "venues"
+          }
+        }
+      ],
+      "table": "matches"
+    },
+    {
+      "rows": [
+        {
+          "match_id": {
+            "external_id": "175450",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "1298",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175450",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179053",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "3833",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179053",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "3857",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "match_teams"
+    },
+    {
+      "rows": [
+        {
+          "batting_team_id": {
+            "external_id": "1298",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 120,
+          "match_id": {
+            "external_id": "175450",
+            "table": "matches"
+          },
+          "total_runs": 194,
+          "wickets": 5
+        },
+        {
+          "batting_team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "1298",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 119,
+          "match_id": {
+            "external_id": "175450",
+            "table": "matches"
+          },
+          "total_runs": 196,
+          "wickets": 6
+        },
+        {
+          "batting_team_id": {
+            "external_id": "3833",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "3857",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 54,
+          "match_id": {
+            "external_id": "179053",
+            "table": "matches"
+          },
+          "total_runs": 62,
+          "wickets": 7
+        },
+        {
+          "batting_team_id": {
+            "external_id": "3857",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "3833",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 44,
+          "match_id": {
+            "external_id": "179053",
+            "table": "matches"
+          },
+          "total_runs": 68,
+          "wickets": 5
+        }
+      ],
+      "table": "innings"
+    }
+  ]
+}
