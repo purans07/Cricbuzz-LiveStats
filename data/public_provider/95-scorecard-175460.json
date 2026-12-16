@@ -1,0 +1,640 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "provider": "cricketapilive-cricbuzz-cricket",
+    "provider_version": "v2",
+    "capability": "match_scorecard",
+    "resource_key": "175460",
+    "fetched_at": "2026-12-16T16:01:30Z",
+    "upstream_updated_at": "2026-12-16T16:00:08Z",
+    "completeness": "partial"
+  },
+  "tables": [
+    {
+      "rows": [
+        {
+          "external_id": "1394",
+          "full_name": "Andre Fletcher"
+        },
+        {
+          "external_id": "11172",
+          "full_name": "Finn Allen"
+        },
+        {
+          "external_id": "13800",
+          "full_name": "Michael Pepper"
+        },
+        {
+          "external_id": "46681",
+          "full_name": "Matthew Tromp"
+        },
+        {
+          "external_id": "6692",
+          "full_name": "Moeen Ali"
+        },
+        {
+          "external_id": "7736",
+          "full_name": "Andre Russell"
+        },
+        {
+          "external_id": "8313",
+          "full_name": "Jason Holder"
+        },
+        {
+          "external_id": "8030",
+          "full_name": "Gulbadin Naib"
+        },
+        {
+          "external_id": "1482427",
+          "full_name": "Tahir Zaman"
+        },
+        {
+          "external_id": "11076",
+          "full_name": "Qais Ahmad"
+        },
+        {
+          "external_id": "1447401",
+          "full_name": "Ibrar Ahmad"
+        },
+        {
+          "external_id": "13214",
+          "full_name": "Azmatullah Omarzai"
+        },
+        {
+          "external_id": "53167",
+          "full_name": "Wahidullah Zadran"
+        },
+        {
+          "external_id": "11220",
+          "full_name": "Alzarri Joseph"
+        },
+        {
+          "external_id": "1463289",
+          "full_name": "Haider Razzaq"
+        },
+        {
+          "external_id": "10173",
+          "full_name": "Tabraiz Shamsi"
+        },
+        {
+          "external_id": "10045",
+          "full_name": "Liam Livingstone"
+        }
+      ],
+      "table": "players"
+    },
+    {
+      "rows": [
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1394",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "11172",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "13800",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "46681",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "6692",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "7736",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "8313",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "13214",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "53167",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "11220",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1463289",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "10173",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "10045",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "match_players"
+    },
+    {
+      "rows": [
+        {
+          "batting_team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 107,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "total_runs": 159,
+          "wickets": 5
+        }
+      ],
+      "table": "innings"
+    },
+    {
+      "rows": [
+        {
+          "balls_faced": 14,
+          "batting_position": 1,
+          "dismissal_text": "st Sagar Kalyan b Wahidullah Zadran",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1394",
+            "table": "players"
+          },
+          "runs": 16,
+          "sixes": 1,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 33,
+          "batting_position": 2,
+          "dismissal_text": "b Tabraiz Shamsi",
+          "fours": 7,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "11172",
+            "table": "players"
+          },
+          "runs": 51,
+          "sixes": 1,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 13,
+          "batting_position": 3,
+          "dismissal_text": "c Shubham Ranjane b Wahidullah Zadran",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "13800",
+            "table": "players"
+          },
+          "runs": 10,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 27,
+          "batting_position": 4,
+          "dismissal_text": "c Alzarri Joseph b Wahidullah Zadran",
+          "fours": 4,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "46681",
+            "table": "players"
+          },
+          "runs": 32,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 14,
+          "batting_position": 5,
+          "dismissal_text": "batting",
+          "fours": 4,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "6692",
+            "table": "players"
+          },
+          "runs": 33,
+          "sixes": 1,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 3,
+          "batting_position": 6,
+          "dismissal_text": "c Heinrich Klaasen b Wahidullah Zadran",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "7736",
+            "table": "players"
+          },
+          "runs": 6,
+          "sixes": 1,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 3,
+          "batting_position": 7,
+          "dismissal_text": "batting",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "is_dismissed": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "8313",
+            "table": "players"
+          },
+          "runs": 2,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "1300",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "batting_performances"
+    },
+    {
+      "rows": [
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "legal_balls": 17,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "13214",
+            "table": "players"
+          },
+          "runs_conceded": 26,
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "wickets": 0
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "legal_balls": 24,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "53167",
+            "table": "players"
+          },
+          "runs_conceded": 21,
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "wickets": 4
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "legal_balls": 18,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "11220",
+            "table": "players"
+          },
+          "runs_conceded": 27,
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "wickets": 0
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "legal_balls": 18,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1463289",
+            "table": "players"
+          },
+          "runs_conceded": 32,
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "wickets": 0
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "legal_balls": 24,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "10173",
+            "table": "players"
+          },
+          "runs_conceded": 31,
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "wickets": 1
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "175460",
+            "table": "innings"
+          },
+          "legal_balls": 6,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "175460",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "10045",
+            "table": "players"
+          },
+          "runs_conceded": 15,
+          "team_id": {
+            "external_id": "1319",
+            "table": "teams"
+          },
+          "wickets": 0
+        }
+      ],
+      "table": "bowling_performances"
+    }
+  ]
+}
