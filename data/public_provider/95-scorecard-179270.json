@@ -1,0 +1,721 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "provider": "cricketapilive-cricbuzz-cricket",
+    "provider_version": "v2",
+    "capability": "match_scorecard",
+    "resource_key": "179270",
+    "fetched_at": "2026-12-22T12:45:19Z",
+    "upstream_updated_at": "2026-12-22T12:44:23Z",
+    "completeness": "partial"
+  },
+  "tables": [
+    {
+      "rows": [
+        {
+          "external_id": "1484343",
+          "full_name": "Krishna Thapa"
+        },
+        {
+          "external_id": "1484323",
+          "full_name": "Bishnu Mahato"
+        },
+        {
+          "external_id": "1484367",
+          "full_name": "Sagar Debbarma"
+        },
+        {
+          "external_id": "1484383",
+          "full_name": "S M Sohail Ahmed"
+        },
+        {
+          "external_id": "1484313",
+          "full_name": "Rohit Rai"
+        },
+        {
+          "external_id": "1484373",
+          "full_name": "Priyottam Das"
+        },
+        {
+          "external_id": "1484353",
+          "full_name": "Samir Shah"
+        },
+        {
+          "external_id": "1484307",
+          "full_name": "Anuj Chhetri"
+        },
+        {
+          "external_id": "1484363",
+          "full_name": "Basant Chetri"
+        },
+        {
+          "external_id": "1484387",
+          "full_name": "Ayan Khan"
+        },
+        {
+          "external_id": "1484397",
+          "full_name": "Srimanta Saikia"
+        },
+        {
+          "external_id": "1485828",
+          "full_name": "Sanjiv"
+        },
+        {
+          "external_id": "1485795",
+          "full_name": "Satyam Dullay"
+        },
+        {
+          "external_id": "1485850",
+          "full_name": "Abhijit"
+        },
+        {
+          "external_id": "1486364",
+          "full_name": "Divek Kumar"
+        },
+        {
+          "external_id": "1485817",
+          "full_name": "Raunak Jaiswal"
+        }
+      ],
+      "table": "players"
+    },
+    {
+      "rows": [
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484343",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484323",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484367",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484383",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484313",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484373",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484353",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484307",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484363",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1484387",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1485828",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1485795",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1485850",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1486364",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "participation": "observed",
+          "player_id": {
+            "external_id": "1485817",
+            "table": "players"
+          },
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "match_players"
+    },
+    {
+      "rows": [
+        {
+          "batting_team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 54,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "total_runs": 50,
+          "wickets": 9
+        }
+      ],
+      "table": "innings"
+    },
+    {
+      "rows": [
+        {
+          "balls_faced": 18,
+          "batting_position": 1,
+          "dismissal_text": "c Shan b Divek Kumar",
+          "fours": 3,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484343",
+            "table": "players"
+          },
+          "runs": 17,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 2,
+          "batting_position": 2,
+          "dismissal_text": "c Shan b Satyam Dullay",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484323",
+            "table": "players"
+          },
+          "runs": 0,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 1,
+          "batting_position": 3,
+          "dismissal_text": "run out (Abhijit)",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484367",
+            "table": "players"
+          },
+          "runs": 1,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 7,
+          "batting_position": 4,
+          "dismissal_text": "c Arun b Satyam Dullay",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484383",
+            "table": "players"
+          },
+          "runs": 2,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 7,
+          "batting_position": 5,
+          "dismissal_text": "c Sanjiv b Raunak Jaiswal",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484313",
+            "table": "players"
+          },
+          "runs": 3,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 3,
+          "batting_position": 6,
+          "dismissal_text": "c Satyam Dullay b Divek Kumar",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484373",
+            "table": "players"
+          },
+          "runs": 4,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 2,
+          "batting_position": 7,
+          "dismissal_text": "c Arun b Raunak Jaiswal",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484353",
+            "table": "players"
+          },
+          "runs": 1,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 7,
+          "batting_position": 8,
+          "dismissal_text": "not out",
+          "fours": 1,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 0,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484307",
+            "table": "players"
+          },
+          "runs": 7,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 5,
+          "batting_position": 9,
+          "dismissal_text": "c Harish Kumar b Divek Kumar",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484363",
+            "table": "players"
+          },
+          "runs": 2,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        },
+        {
+          "balls_faced": 3,
+          "batting_position": 10,
+          "dismissal_text": "c Arun b Raunak Jaiswal",
+          "fours": 0,
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "is_dismissed": 1,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1484387",
+            "table": "players"
+          },
+          "runs": 0,
+          "sixes": 0,
+          "team_id": {
+            "external_id": "3893",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "batting_performances"
+    },
+    {
+      "rows": [
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "legal_balls": 6,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1485828",
+            "table": "players"
+          },
+          "runs_conceded": 10,
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          },
+          "wickets": 0
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "legal_balls": 12,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1485795",
+            "table": "players"
+          },
+          "runs_conceded": 9,
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          },
+          "wickets": 2
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "legal_balls": 12,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1485850",
+            "table": "players"
+          },
+          "runs_conceded": 11,
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          },
+          "wickets": 0
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "legal_balls": 12,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1486364",
+            "table": "players"
+          },
+          "runs_conceded": 8,
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          },
+          "wickets": 3
+        },
+        {
+          "innings_id": {
+            "innings_number": 1,
+            "match_external_id": "179270",
+            "table": "innings"
+          },
+          "legal_balls": 12,
+          "maidens": 0,
+          "match_id": {
+            "external_id": "179270",
+            "table": "matches"
+          },
+          "player_id": {
+            "external_id": "1485817",
+            "table": "players"
+          },
+          "runs_conceded": 9,
+          "team_id": {
+            "external_id": "3933",
+            "table": "teams"
+          },
+          "wickets": 3
+        }
+      ],
+      "table": "bowling_performances"
+    }
+  ]
+}
