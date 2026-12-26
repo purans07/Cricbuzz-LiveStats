@@ -5,20 +5,20 @@
     "provider_version": "v2",
     "capability": "live_matches",
     "resource_key": "list",
-    "fetched_at": "2026-12-25T12:18:11Z",
-    "upstream_updated_at": "2026-12-25T12:18:03Z",
+    "fetched_at": "2026-12-26T11:44:20Z",
+    "upstream_updated_at": "2026-12-26T11:44:18Z",
     "completeness": "partial"
   },
   "tables": [
     {
       "rows": [
         {
-          "code": "INTERNATIONAL_T20",
-          "family": "T20",
+          "code": "TEST",
+          "family": "TEST",
           "level": "international"
         },
         {
-          "code": "DOMESTIC_T20",
+          "code": "LEAGUE_T20",
           "family": "T20",
           "level": "domestic"
         }
@@ -28,24 +28,44 @@
     {
       "rows": [
         {
-          "external_id": "3433",
+          "external_id": "4",
           "is_international": 1,
-          "name": "Uzbekistan"
+          "name": "Australia"
         },
         {
-          "external_id": "384",
+          "external_id": "13",
           "is_international": 1,
-          "name": "Thailand"
+          "name": "New Zealand"
         },
         {
-          "external_id": "3933",
-          "is_international": 0,
-          "name": "South Zone PDC"
+          "external_id": "11",
+          "is_international": 1,
+          "name": "South Africa"
         },
         {
-          "external_id": "3900",
+          "external_id": "9",
+          "is_international": 1,
+          "name": "England"
+        },
+        {
+          "external_id": "196",
           "is_international": 0,
-          "name": "Real Challengers Bengaluru"
+          "name": "Melbourne Stars"
+        },
+        {
+          "external_id": "197",
+          "is_international": 0,
+          "name": "Perth Scorchers"
+        },
+        {
+          "external_id": "198",
+          "is_international": 0,
+          "name": "Sydney Sixers"
+        },
+        {
+          "external_id": "193",
+          "is_international": 0,
+          "name": "Brisbane Heat"
         }
       ],
       "table": "teams"
@@ -53,14 +73,24 @@
     {
       "rows": [
         {
-          "city": "Bangkok",
-          "external_id": "474",
-          "name": "Terdthai Cricket Ground"
+          "city": "Melbourne",
+          "external_id": "87",
+          "name": "Melbourne Cricket Ground"
         },
         {
-          "city": "Bengaluru",
-          "external_id": "1438513",
-          "name": "Acharya Stadium"
+          "city": "Centurion",
+          "external_id": "75",
+          "name": "SuperSport Park"
+        },
+        {
+          "city": "Perth",
+          "external_id": "512",
+          "name": "Perth Stadium"
+        },
+        {
+          "city": "Sydney",
+          "external_id": "34",
+          "name": "Sydney Cricket Ground"
         }
       ],
       "table": "venues"
@@ -68,16 +98,22 @@
     {
       "rows": [
         {
-          "end_date": "2026-12-27",
-          "external_id": "13780",
-          "name": "Uzbekistan tour of Thailand, 2026",
-          "start_date": "2026-12-23"
+          "end_date": "2027-01-10",
+          "external_id": "11858",
+          "name": "New Zealand tour of Australia, 2026-27",
+          "start_date": "2026-12-09"
         },
         {
-          "end_date": "2027-01-01",
-          "external_id": "13593",
-          "name": "Indian Softball Cricket League 2026",
-          "start_date": "2026-11-25"
+          "end_date": "2027-01-09",
+          "external_id": "11612",
+          "name": "England tour of South Africa, 2026-27",
+          "start_date": "2026-12-17"
+        },
+        {
+          "end_date": "2027-01-28",
+          "external_id": "12731",
+          "name": "Big Bash League 2026-27",
+          "start_date": "2026-12-12"
         }
       ],
       "table": "series"
@@ -86,21 +122,31 @@
       "rows": [
         {
           "format_id": {
-            "code": "INTERNATIONAL_T20",
+            "code": "TEST",
             "table": "formats"
           },
           "series_id": {
-            "external_id": "13780",
+            "external_id": "11858",
             "table": "series"
           }
         },
         {
           "format_id": {
-            "code": "DOMESTIC_T20",
+            "code": "TEST",
             "table": "formats"
           },
           "series_id": {
-            "external_id": "13593",
+            "external_id": "11612",
+            "table": "series"
+          }
+        },
+        {
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12731",
             "table": "series"
           }
         }
@@ -110,59 +156,78 @@
     {
       "rows": [
         {
-          "description": "4th T20I",
-          "external_id": "185813",
+          "description": "3rd Test",
+          "external_id": "151239",
           "format_id": {
-            "code": "INTERNATIONAL_T20",
+            "code": "TEST",
             "table": "formats"
           },
           "series_id": {
-            "external_id": "13780",
+            "external_id": "11858",
             "table": "series"
           },
-          "starts_at": "2026-12-25T06:30:00Z",
-          "status": "completed",
-          "status_text": "Thailand won by 5 wkts",
-          "venue_id": {
-            "external_id": "474",
-            "table": "venues"
-          }
-        },
-        {
-          "description": "3rd T20I",
-          "external_id": "185812",
-          "format_id": {
-            "code": "INTERNATIONAL_T20",
-            "table": "formats"
-          },
-          "series_id": {
-            "external_id": "13780",
-            "table": "series"
-          },
-          "starts_at": "2026-12-25T02:30:00Z",
-          "status": "completed",
-          "status_text": "Thailand won by 77 runs",
-          "venue_id": {
-            "external_id": "474",
-            "table": "venues"
-          }
-        },
-        {
-          "description": "118th Match, Group D",
-          "external_id": "179351",
-          "format_id": {
-            "code": "DOMESTIC_T20",
-            "table": "formats"
-          },
-          "series_id": {
-            "external_id": "13593",
-            "table": "series"
-          },
-          "starts_at": "2026-12-25T11:30:00Z",
+          "starts_at": "2026-12-25T23:30:00Z",
           "status": "live",
-          "status_text": "Innings Break",
+          "status_text": "Day 1: Stumps",
           "venue_id": {
-            "external_id": "1438513",
+            "external_id": "87",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "2nd Test",
+          "external_id": "148041",
+          "format_id": {
+            "code": "TEST",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "11612",
+            "table": "series"
+          },
+          "starts_at": "2026-12-26T08:00:00Z",
+          "status": "live",
+          "status_text": "Day 1: 2nd Session",
+          "venue_id": {
+            "external_id": "75",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "13th Match",
+          "external_id": "167520",
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12731",
+            "table": "series"
+          },
+          "starts_at": "2026-12-26T10:15:00Z",
+          "status": "live",
+          "status_text": "Perth Scorchers opt to bowl",
+          "venue_id": {
+            "external_id": "512",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "12th Match",
+          "external_id": "167511",
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12731",
+            "table": "series"
+          },
+          "starts_at": "2026-12-26T07:05:00Z",
+          "status": "completed",
+          "status_text": "Sydney Sixers won by 27 runs",
+          "venue_id": {
+            "external_id": "34",
             "table": "venues"
           }
         }
@@ -173,67 +238,89 @@
       "rows": [
         {
           "match_id": {
-            "external_id": "185813",
+            "external_id": "151239",
             "table": "matches"
           },
           "slot": 1,
           "team_id": {
-            "external_id": "3433",
+            "external_id": "4",
             "table": "teams"
           }
         },
         {
           "match_id": {
-            "external_id": "185813",
+            "external_id": "151239",
             "table": "matches"
           },
           "slot": 2,
           "team_id": {
-            "external_id": "384",
+            "external_id": "13",
             "table": "teams"
           }
         },
         {
           "match_id": {
-            "external_id": "185812",
+            "external_id": "148041",
             "table": "matches"
           },
           "slot": 1,
           "team_id": {
-            "external_id": "384",
+            "external_id": "11",
             "table": "teams"
           }
         },
         {
           "match_id": {
-            "external_id": "185812",
+            "external_id": "148041",
             "table": "matches"
           },
           "slot": 2,
           "team_id": {
-            "external_id": "3433",
+            "external_id": "9",
             "table": "teams"
           }
         },
         {
           "match_id": {
-            "external_id": "179351",
+            "external_id": "167520",
             "table": "matches"
           },
           "slot": 1,
           "team_id": {
-            "external_id": "3933",
+            "external_id": "196",
             "table": "teams"
           }
         },
         {
           "match_id": {
-            "external_id": "179351",
+            "external_id": "167520",
             "table": "matches"
           },
           "slot": 2,
           "team_id": {
-            "external_id": "3900",
+            "external_id": "197",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "167511",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "198",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "167511",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "193",
             "table": "teams"
           }
         }
@@ -244,93 +331,93 @@
       "rows": [
         {
           "batting_team_id": {
-            "external_id": "3433",
+            "external_id": "4",
             "table": "teams"
           },
           "bowling_team_id": {
-            "external_id": "384",
+            "external_id": "13",
             "table": "teams"
           },
           "innings_number": 1,
-          "legal_balls": 120,
+          "legal_balls": 174,
           "match_id": {
-            "external_id": "185813",
+            "external_id": "151239",
             "table": "matches"
           },
-          "total_runs": 130,
+          "total_runs": 81,
           "wickets": 3
         },
         {
           "batting_team_id": {
-            "external_id": "384",
+            "external_id": "11",
             "table": "teams"
           },
           "bowling_team_id": {
-            "external_id": "3433",
+            "external_id": "9",
             "table": "teams"
           },
-          "innings_number": 2,
-          "legal_balls": 86,
+          "innings_number": 1,
+          "legal_balls": 233,
           "match_id": {
-            "external_id": "185813",
+            "external_id": "148041",
             "table": "matches"
           },
-          "total_runs": 133,
-          "wickets": 5
+          "total_runs": 112,
+          "wickets": 4
         },
         {
           "batting_team_id": {
-            "external_id": "384",
+            "external_id": "196",
             "table": "teams"
           },
           "bowling_team_id": {
-            "external_id": "3433",
+            "external_id": "197",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 98,
+          "match_id": {
+            "external_id": "167520",
+            "table": "matches"
+          },
+          "total_runs": 153,
+          "wickets": 2
+        },
+        {
+          "batting_team_id": {
+            "external_id": "198",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "193",
             "table": "teams"
           },
           "innings_number": 1,
           "legal_balls": 120,
           "match_id": {
-            "external_id": "185812",
+            "external_id": "167511",
             "table": "matches"
           },
-          "total_runs": 138,
+          "total_runs": 169,
           "wickets": 7
         },
         {
           "batting_team_id": {
-            "external_id": "3433",
+            "external_id": "193",
             "table": "teams"
           },
           "bowling_team_id": {
-            "external_id": "384",
+            "external_id": "198",
             "table": "teams"
           },
           "innings_number": 2,
-          "legal_balls": 101,
+          "legal_balls": 120,
           "match_id": {
-            "external_id": "185812",
+            "external_id": "167511",
             "table": "matches"
           },
-          "total_runs": 61,
-          "wickets": 10
-        },
-        {
-          "batting_team_id": {
-            "external_id": "3933",
-            "table": "teams"
-          },
-          "bowling_team_id": {
-            "external_id": "3900",
-            "table": "teams"
-          },
-          "innings_number": 1,
-          "legal_balls": 54,
-          "match_id": {
-            "external_id": "179351",
-            "table": "matches"
-          },
-          "total_runs": 66,
-          "wickets": 10
+          "total_runs": 142,
+          "wickets": 6
         }
       ],
       "table": "innings"
