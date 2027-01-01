@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "provider": "cricketapilive-cricbuzz-cricket",
+    "provider_version": "v2",
+    "capability": "live_matches",
+    "resource_key": "list",
+    "fetched_at": "2026-12-31T13:11:41Z",
+    "upstream_updated_at": "2026-12-31T13:11:19Z",
+    "completeness": "partial"
+  },
+  "tables": [
+    {
+      "rows": [
+        {
+          "code": "LEAGUE_T20",
+          "family": "T20",
+          "level": "domestic"
+        },
+        {
+          "code": "WOMEN_T20",
+          "family": "T20",
+          "level": "other"
+        }
+      ],
+      "table": "formats"
+    },
+    {
+      "rows": [
+        {
+          "external_id": "199",
+          "is_international": 0,
+          "name": "Adelaide Strikers"
+        },
+        {
+          "external_id": "196",
+          "is_international": 0,
+          "name": "Melbourne Stars"
+        },
+        {
+          "external_id": "1514",
+          "is_international": 0,
+          "name": "Philippines Women"
+        },
+        {
+          "external_id": "484",
+          "is_international": 0,
+          "name": "Indonesia Women"
+        }
+      ],
+      "table": "teams"
+    },
+    {
+      "rows": [
+        {
+          "city": "Adelaide",
+          "external_id": "40",
+          "name": "Adelaide Oval"
+        },
+        {
+          "city": "Bali",
+          "external_id": "1179",
+          "name": "Udayana Cricket Ground"
+        }
+      ],
+      "table": "venues"
+    },
+    {
+      "rows": [
+        {
+          "end_date": "2027-01-28",
+          "external_id": "12731",
+          "name": "Big Bash League 2026-27",
+          "start_date": "2026-12-12"
+        },
+        {
+          "end_date": "2027-01-02",
+          "external_id": "13773",
+          "name": "Philippines Women tour of Indonesia, 2026",
+          "start_date": "2026-12-29"
+        }
+      ],
+      "table": "series"
+    },
+    {
+      "rows": [
+        {
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12731",
+            "table": "series"
+          }
+        },
+        {
+          "format_id": {
+            "code": "WOMEN_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13773",
+            "table": "series"
+          }
+        }
+      ],
+      "table": "series_formats"
+    },
+    {
+      "rows": [
+        {
+          "description": "18th Match",
+          "external_id": "167557",
+          "format_id": {
+            "code": "LEAGUE_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "12731",
+            "table": "series"
+          },
+          "starts_at": "2026-12-31T08:15:00Z",
+          "status": "completed",
+          "status_text": "Adelaide Strikers won by 64 runs",
+          "venue_id": {
+            "external_id": "40",
+            "table": "venues"
+          }
+        },
+        {
+          "description": "5th T20I",
+          "external_id": "185760",
+          "format_id": {
+            "code": "WOMEN_T20",
+            "table": "formats"
+          },
+          "series_id": {
+            "external_id": "13773",
+            "table": "series"
+          },
+          "starts_at": "2026-12-31T01:30:00Z",
+          "status": "completed",
+          "status_text": "Indonesia Women won by 8 wkts",
+          "venue_id": {
+            "external_id": "1179",
+            "table": "venues"
+          }
+        }
+      ],
+      "table": "matches"
+    },
+    {
+      "rows": [
+        {
+          "match_id": {
+            "external_id": "167557",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "199",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "167557",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "196",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "185760",
+            "table": "matches"
+          },
+          "slot": 1,
+          "team_id": {
+            "external_id": "1514",
+            "table": "teams"
+          }
+        },
+        {
+          "match_id": {
+            "external_id": "185760",
+            "table": "matches"
+          },
+          "slot": 2,
+          "team_id": {
+            "external_id": "484",
+            "table": "teams"
+          }
+        }
+      ],
+      "table": "match_teams"
+    },
+    {
+      "rows": [
+        {
+          "batting_team_id": {
+            "external_id": "199",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "196",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 120,
+          "match_id": {
+            "external_id": "167557",
+            "table": "matches"
+          },
+          "total_runs": 167,
+          "wickets": 5
+        },
+        {
+          "batting_team_id": {
+            "external_id": "196",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "199",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 106,
+          "match_id": {
+            "external_id": "167557",
+            "table": "matches"
+          },
+          "total_runs": 103,
+          "wickets": 10
+        },
+        {
+          "batting_team_id": {
+            "external_id": "1514",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "484",
+            "table": "teams"
+          },
+          "innings_number": 1,
+          "legal_balls": 120,
+          "match_id": {
+            "external_id": "185760",
+            "table": "matches"
+          },
+          "total_runs": 59,
+          "wickets": 8
+        },
+        {
+          "batting_team_id": {
+            "external_id": "484",
+            "table": "teams"
+          },
+          "bowling_team_id": {
+            "external_id": "1514",
+            "table": "teams"
+          },
+          "innings_number": 2,
+          "legal_balls": 56,
+          "match_id": {
+            "external_id": "185760",
+            "table": "matches"
+          },
+          "total_runs": 60,
+          "wickets": 2
+        }
+      ],
+      "table": "innings"
+    }
+  ]
+}
